@@ -2,7 +2,7 @@
   "dataset": "Ko-RealtimeQA",
   "month": "2026-08",
   "version": "v1",
-  "usage": "academic/research only",
+  "usage": "qa/qa_public/source: CC BY 4.0; retrieve: research use only; see license_by_file and LICENSE",
   "source": "korea.kr 정책뉴스 (공공누리 제1유형)",
   "license_by_file": {
     "202608_qa.jsonl": "CC BY 4.0 (korea.kr 정책뉴스, 공공누리 제1유형)",

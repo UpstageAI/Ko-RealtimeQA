@@ -1,0 +1,112 @@
+Ko-RealtimeQA License
+
+Copyright (c) 2026 Upstage AI
+
+Ko-RealtimeQA consists of (A) question-answer data and source articles,
+(B) frozen web-search snapshots, and (C) an evaluation script. Each component
+is provided under the terms below.
+
+
+====================================================================
+A. QA data and source articles
+   (release/<YYYY-MM>/<YYYYMM>_qa.jsonl, <YYYYMM>_qa_public.jsonl,
+    <YYYYMM>_source.jsonl)
+====================================================================
+
+Creative Commons Attribution 4.0 International Public License (CC BY 4.0)
+
+You are free to:
+
+- Share — copy and redistribute the material in any medium or format
+- Adapt — remix, transform, and build upon the material for any purpose,
+  even commercially
+
+Under the following terms:
+
+1. Attribution (BY) — You must give appropriate credit, provide a link to
+   the license, and indicate if changes were made. You may do so in any
+   reasonable manner, but not in any way that suggests the licensor
+   endorses you or your use.
+
+2. No additional restrictions — You may not apply legal terms or
+   technological measures that legally restrict others from doing anything
+   the license permits.
+
+Full license text:
+https://creativecommons.org/licenses/by/4.0/
+
+Source notice:
+The questions, answers and source texts are derived from policy news
+articles published by the Republic of Korea government on korea.kr
+(대한민국 정책브리핑), which are provided under the Korea Open Government
+License (KOGL, 공공누리) Type 1. The original article URL is recorded in
+the `source_url` field of every record.
+
+Some content on korea.kr (contributed columns, articles reprinted from other
+media, photographs and other third-party material) may not be covered by
+KOGL Type 1. Rights in such content remain with the original authors, and
+the takedown procedure in section B also applies to it.
+
+
+====================================================================
+B. Web-search snapshots
+   (release/<YYYY-MM>/<YYYYMM>_retrieve.jsonl)
+====================================================================
+
+Research use only.
+
+The search snapshots contain the full text of third-party web documents
+collected from a public web search engine at a fixed point in time so that
+the "retrieved" evaluation condition is reproducible. The copyright of each
+document remains with its original author or publisher.
+
+You may:
+
+- Use the snapshots for academic and non-commercial research, including
+  reproducing the published evaluation results.
+
+You may not:
+
+- Use the snapshots for commercial purposes.
+- Redistribute the snapshots separately from this dataset, or republish
+  the contained documents.
+
+Each document records its original URL, title and publication date so that
+the source can be traced.
+
+Takedown: rights holders who wish to have their content removed may contact
+the address below (or open an issue on this repository) with the URL of the
+document. The text of the document will be removed from the snapshots; the
+URL and title may be kept so that the evaluation structure stays intact.
+
+
+====================================================================
+C. Evaluation script
+   (eval/evaluate.py and other code files)
+====================================================================
+
+Apache License, Version 2.0
+
+Licensed under the Apache License, Version 2.0 (the "License"); you may not
+use these files except in compliance with the License. You may obtain a
+copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS, WITHOUT
+WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the
+License for the specific language governing permissions and limitations
+under the License.
+
+
+====================================================================
+Disclaimer
+====================================================================
+
+This dataset is provided "as is", without warranties or guarantees of any
+kind. The answers reflect the content of the source articles at the time of
+publication and may become outdated. The authors and Upstage AI assume no
+responsibility for any damages or losses arising from its use.
+
+Contact: taehwan.oh@upstage.ai

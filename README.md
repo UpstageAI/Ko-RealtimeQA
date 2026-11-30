@@ -2,7 +2,7 @@
 
 한국어 **최신성(time-sensitive) QA 벤치마크**. `korea.kr`(대한민국 정책브리핑) 정책뉴스를 재료로, 모델의 지식 cutoff 이후에 일어난 사건·사실을 묻는 질문-정답 세트를 매월 발행하는 **dynamic 벤치마크**다. 각 회차는 독립 스냅샷이다.
 
-- 용도: **학술·연구용**
+- 라이선스: QA·원문 **CC BY 4.0** / 검색 동결본 **연구용(research use only)** / 평가 코드 **Apache-2.0** (§라이선스)
 - 회차 단위: 월별 (예: `2026-06` = 2026년 6월 발행 기사 기준)
 - 평가 조건: `closed` / `retrieved` / `oracle` 3종
 
@@ -19,7 +19,7 @@ LLM은 학습 cutoff 이후의 사건·수치를 스스로 알 수 없다. 정�
 ```
 Ko-RealtimeQA/
 ├── README.md                    데이터셋 소개·사용법 (이 파일)
-├── LICENSE.md
+├── LICENSE                      라이선스 (구성요소별)
 ├── release/                     회차별 데이터 (월별로 업데이트)
 │   ├── 2026-06/                     과거 회차 — 정답 공개
 │   │   ├── 202606_qa.jsonl              정답 포함 (채점 기준)
@@ -100,9 +100,32 @@ python eval/evaluate.py --month 2026-09 \
 
 ## 라이선스
 
-- QA·원문 (`_qa` / `_qa_public` / `_source`): **CC BY 4.0** (korea.kr 정책뉴스, 공공누리 제1유형)
-- 검색 스냅샷 (`_retrieve`): **연구용(research use only)** — 제3자 웹 콘텐츠, 상업적 이용 불가
+| 구성요소 | 라이선스 | 비고 |
+|---|---|---|
+| QA·원문 (`_qa` / `_qa_public` / `_source`) | **CC BY 4.0** | korea.kr 정책뉴스(공공누리 제1유형) 기반. 외부 기고, 타 언론 전재 기사, 사진 등 제3자 저작물은 원저작자 권리 |
+| 검색 동결본 (`_retrieve`) | **연구용(research use only)** | 제3자 웹 문서 본문 포함. 저작권은 각 원저작자에게 있음. 평가 재현과 비상업 연구에만 사용, 상업적 이용과 별도 재배포 금지 |
+| 평가 코드 (`eval/`) | **Apache-2.0** | |
 
-회차별 상세·체크섬은 각 `release/<월>/manifest.json` 참조. 자세한 내용은 [LICENSE.md](LICENSE.md).
+회차별 파일 단위 라이선스와 SHA256 체크섬은 각 `release/<월>/manifest.json` 참조. 전문은 [LICENSE](LICENSE).
+
+### 삭제 요청 (takedown)
+
+검색 동결본과 원문에 포함된 문서의 권리자가 삭제를 원하면 해당 문서 URL과 함께 아래 주소로 연락하거나 이 저장소에 이슈를 남겨 주시기 바란다. 확인 후 해당 문서의 본문을 제거한다(평가 구조 유지를 위해 URL·제목은 남길 수 있음).
+
+## 참고한 연구
+
+이 벤치마크의 회차 운영 방식과 검색 동결본(`_retrieve`) 구성은 영어 벤치마크 **RealTime QA**를 참고했다. 데이터와 코드는 독립적으로 제작했다.
+
+- 저장소: https://github.com/realtimeqa/realtimeqa_public
+- 논문: Kasai et al., *RealTime QA: What's the Answer Right Now?*, NeurIPS 2023 Datasets and Benchmarks Track. [arXiv:2207.13332](https://arxiv.org/abs/2207.13332)
+
+```bibtex
+@inproceedings{kasai2023realtime,
+  title     = {RealTime {QA}: What's the Answer Right Now?},
+  author    = {Kasai, Jungo and Sakaguchi, Keisuke and Takahashi, Yoichi and Le Bras, Ronan and Asai, Akari and Yu, Xinyan and Radev, Dragomir and Smith, Noah A. and Choi, Yejin and Inui, Kentaro},
+  booktitle = {Thirty-seventh Conference on Neural Information Processing Systems Datasets and Benchmarks Track},
+  year      = {2023}
+}
+```
 
 문의: taehwan.oh@upstage.ai
