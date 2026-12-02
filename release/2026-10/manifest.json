@@ -1,0 +1,31 @@
+{
+  "dataset": "Ko-RealtimeQA",
+  "month": "2026-10",
+  "version": "v1",
+  "usage": "qa/qa_public/source: CC BY 4.0; retrieve: research use only; see license_by_file and LICENSE",
+  "source": "korea.kr 정책뉴스 (공공누리 제1유형)",
+  "license_by_file": {
+    "202610_qa.jsonl": "CC BY 4.0 (korea.kr 정책뉴스, 공공누리 제1유형)",
+    "202610_qa_public.jsonl": "CC BY 4.0 (korea.kr 정책뉴스, 공공누리 제1유형)",
+    "202610_source.jsonl": "CC BY 4.0 (korea.kr 정책뉴스 원문, 공공누리 제1유형)",
+    "202610_retrieve.jsonl": "연구용(research use only). 제3자 웹 콘텐츠로 원저작권자 소유 — 재현성 목적 수집·저장, 각 문서 URL 명시(출처 추적), 권리자 요청 시 삭제(takedown). 상업적 이용 불가."
+  },
+  "schema_version": "4.1",
+  "answers_separated": true,
+  "counts": {
+    "qa": 227,
+    "articles": 227
+  },
+  "files": {
+    "qa": "202610_qa.jsonl",
+    "qa_public": "202610_qa_public.jsonl",
+    "source": "202610_source.jsonl",
+    "retrieve": "202610_retrieve.jsonl"
+  },
+  "sha256": {
+    "202610_qa.jsonl": "5496067a108abc449cd01cd1b39117b734d6b7513203c3d8a6fe3e42a9f5acfd",
+    "202610_qa_public.jsonl": "270714b49abb9abd83ece07e8ce61dba5130de3a98bb70973255c5dcb67a042c",
+    "202610_source.jsonl": "85e561e97467e603276de8dad572b4c08cd354695c10bf15c0372a4fd82245a1",
+    "202610_retrieve.jsonl": "71a56ba6b5853aa81434afcd9b50092e5a16c7c7089689c3bdce739ee1a7d40f"
+  }
+}

@@ -1,0 +1,30 @@
+{
+ "dataset": "Ko-RealtimeQA",
+ "month": "2026-11",
+ "version": "v1",
+ "usage": "qa/qa_public/source: CC BY 4.0; retrieve: research use only; see license_by_file and LICENSE",
+ "source": "korea.kr 정책뉴스 (공공누리 제1유형)",
+ "license_by_file": {
+  "202611_qa_public.jsonl": "CC BY 4.0 (korea.kr 정책뉴스, 공공누리 제1유형)",
+  "202611_source.jsonl": "CC BY 4.0 (korea.kr 정책뉴스 원문, 공공누리 제1유형)",
+  "202611_retrieve.jsonl": "연구용(research use only). 제3자 웹 콘텐츠로 원저작권자 소유 — 재현성 목적 수집·저장, 각 문서 URL 명시(출처 추적), 권리자 요청 시 삭제(takedown). 상업적 이용 불가."
+ },
+ "schema_version": "4.1",
+ "answers_separated": true,
+ "counts": {
+  "qa": 230,
+  "articles": 230
+ },
+ "files": {
+  "qa_public": "202611_qa_public.jsonl",
+  "source": "202611_source.jsonl",
+  "retrieve": "202611_retrieve.jsonl"
+ },
+ "sha256": {
+  "202611_qa_public.jsonl": "99d6f56aac8676907eeb653c9a4ba4497574bf283ae1fc327cac651a2964f297",
+  "202611_source.jsonl": "c77d8fad2fb2727d5a6ea5cfda6d8f9017c168621b3b363db0ddd5a390b175c6",
+  "202611_retrieve.jsonl": "bc7f71839f8ea733aa5f9efe11ca6726cda7043be83ed881e9fd5605f580210e"
+ },
+ "answers_withheld": true,
+ "note": "현재 회차: gold 정답(_qa)은 평가 창 종료 후 공개"
+}
